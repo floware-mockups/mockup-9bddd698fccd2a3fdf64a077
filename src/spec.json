@@ -1,0 +1,801 @@
+{
+  "title": "Cabina di regia per il ciclo PIAO",
+  "description": "Spazio interno per coordinare redazione, verifiche, monitoraggio e aggiornamento annuale del PIAO, con tracciamento per fase e sottosezione. Dati dimostrativi inventati.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "cruscotto-ciclo",
+      "title": "Cruscotto del ciclo",
+      "description": "Avanzamento della redazione e dei controlli, con scadenze e richieste di dati da gestire.",
+      "metrics": [
+        {
+          "label": "Sottosezioni in lavorazione",
+          "value": "5"
+        },
+        {
+          "label": "Fasi completate",
+          "value": "2 / 7"
+        },
+        {
+          "label": "Richieste in ritardo",
+          "value": "3"
+        },
+        {
+          "label": "Verifiche da integrare",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Sottosezione",
+        "Fase",
+        "Stato",
+        "Responsabile"
+      ],
+      "rows": [
+        [
+          "2.1 Valore pubblico territoriale",
+          "Contesto e OVPT",
+          "In lavorazione",
+          "Integration Team Lumo"
+        ],
+        [
+          "2.2 Performance",
+          "Redazione",
+          "Da avviare",
+          "Settore Vela"
+        ],
+        [
+          "2.3 Rischi e trasparenza",
+          "Verifica",
+          "Da integrare",
+          "Unità Nubi"
+        ],
+        [
+          "3.1 Organizzazione",
+          "Redazione",
+          "In lavorazione",
+          "Settore Riva"
+        ],
+        [
+          "3.3.2 Formazione",
+          "Raccolta dati",
+          "In attesa",
+          "Servizio Lume"
+        ],
+        [
+          "4 Monitoraggio",
+          "Pianificazione",
+          "Completata",
+          "Integration Team Lumo"
+        ]
+      ],
+      "form": [
+        "Sottosezione",
+        "Fase",
+        "Stato",
+        "Responsabile"
+      ]
+    },
+    {
+      "id": "fasi-cronoprogramma",
+      "title": "Fasi e cronoprogramma",
+      "description": "Pianificazione delle attività dalla nomina del gruppo di lavoro fino al monitoraggio annuale.",
+      "metrics": [
+        {
+          "label": "Fasi pianificate",
+          "value": "7"
+        },
+        {
+          "label": "Attività con scadenza vicina",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Fase",
+        "Data",
+        "Attività",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "0 Avvio",
+          "02/02/2026",
+          "Nomina Integration Team e checklist documenti",
+          "Completata"
+        ],
+        [
+          "1 Anagrafica",
+          "10/02/2026",
+          "Raccordo con DUP e schede di sezione",
+          "Completata"
+        ],
+        [
+          "2 Contesto e OVPT",
+          "18/02/2026",
+          "Contesto territoriale e obiettivi",
+          "In lavorazione"
+        ],
+        [
+          "3 Processi",
+          "02/03/2026",
+          "Mappatura unica e integrata",
+          "Da avviare"
+        ],
+        [
+          "4 Sottosezioni",
+          "16/03/2026",
+          "Bozze e verifiche",
+          "Da avviare"
+        ],
+        [
+          "5 Consolidamento",
+          "20/04/2026",
+          "Pareri e proposta di approvazione",
+          "Da avviare"
+        ]
+      ],
+      "form": [
+        "Fase",
+        "Data",
+        "Attività",
+        "Stato"
+      ]
+    },
+    {
+      "id": "schede-sottosezioni",
+      "title": "Schede delle sottosezioni",
+      "description": "Gestione delle schede generali e funzionali, con rinvii, indicatori e verifiche di completezza.",
+      "metrics": [
+        {
+          "label": "Schede censite",
+          "value": "12"
+        },
+        {
+          "label": "Bozze da revisionare",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Sottosezione",
+        "Scheda",
+        "Responsabile",
+        "Verifica"
+      ],
+      "rows": [
+        [
+          "1.1 Chi siamo",
+          "Parte generale",
+          "Integration Team Lumo",
+          "Rinvio da controllare"
+        ],
+        [
+          "1.2 Cosa facciamo",
+          "Parte funzionale",
+          "Settore Vela",
+          "Da avviare"
+        ],
+        [
+          "2.1 Valore pubblico territoriale",
+          "Parte generale",
+          "Unità Nubi",
+          "In revisione"
+        ],
+        [
+          "2.2 Performance",
+          "Parte funzionale",
+          "Settore Riva",
+          "Indicatori da completare"
+        ],
+        [
+          "2.3 Rischi e trasparenza",
+          "Parte generale",
+          "Unità Lume",
+          "Schema da verificare"
+        ],
+        [
+          "3.3.2 Formazione",
+          "Parte funzionale",
+          "Servizio Vela",
+          "Rinvio da controllare"
+        ]
+      ],
+      "form": [
+        "Sottosezione",
+        "Scheda",
+        "Responsabile",
+        "Verifica"
+      ]
+    },
+    {
+      "id": "richieste-dati",
+      "title": "Richieste di dati",
+      "description": "Tracciamento delle richieste inviate alle unità organizzative e dei riscontri necessari per completare le schede.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "6"
+        },
+        {
+          "label": "Risposte ricevute",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Richiesta",
+        "Unità organizzativa",
+        "Data invio",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Indicatori e baseline",
+          "Settore Vela",
+          "05/02/2026",
+          "Ricevuta"
+        ],
+        [
+          "Esiti monitoraggi precedenti",
+          "Unità Nubi",
+          "06/02/2026",
+          "Sollecitata"
+        ],
+        [
+          "Dotazione organica",
+          "Servizio Lume",
+          "08/02/2026",
+          "Inviata"
+        ],
+        [
+          "Flussi di trasparenza",
+          "Settore Riva",
+          "09/02/2026",
+          "Ricevuta"
+        ],
+        [
+          "Mappatura processi",
+          "Unità Vela",
+          "11/02/2026",
+          "Sollecitata"
+        ],
+        [
+          "Piano formativo",
+          "Servizio Nubi",
+          "12/02/2026",
+          "Inviata"
+        ]
+      ],
+      "form": [
+        "Richiesta",
+        "Unità organizzativa",
+        "Data invio",
+        "Stato"
+      ]
+    },
+    {
+      "id": "monitoraggio-annuale",
+      "title": "Monitoraggio e aggiornamento",
+      "description": "Piano di monitoraggio, rilevazioni intermedie e decisione annuale di conferma o aggiornamento per sottosezione.",
+      "metrics": [
+        {
+          "label": "Rilevazioni pianificate",
+          "value": "8"
+        },
+        {
+          "label": "Schede con esito intermedio",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Sottosezione",
+        "Data rilevazione",
+        "Esito",
+        "Decisione annuale"
+      ],
+      "rows": [
+        [
+          "2.1 Valore pubblico territoriale",
+          "30/06/2026",
+          "Verde",
+          "Conferma da valutare"
+        ],
+        [
+          "2.2 Performance",
+          "30/06/2026",
+          "Giallo",
+          "Aggiorna da valutare"
+        ],
+        [
+          "2.3 Rischi e trasparenza",
+          "30/06/2026",
+          "Giallo",
+          "Aggiorna da valutare"
+        ],
+        [
+          "3.1 Organizzazione",
+          "30/06/2026",
+          "Verde",
+          "Conferma da valutare"
+        ],
+        [
+          "3.3.1 Fabbisogno del personale",
+          "30/06/2026",
+          "Rosso",
+          "Aggiorna da valutare"
+        ],
+        [
+          "3.3.2 Formazione",
+          "30/06/2026",
+          "Verde",
+          "Conferma da valutare"
+        ]
+      ],
+      "form": [
+        "Sottosezione",
+        "Data rilevazione",
+        "Esito",
+        "Decisione annuale"
+      ]
+    },
+    {
+      "id": "profili-ruolo-carriere",
+      "title": "Profili di ruolo e carriere",
+      "description": "Sottosezione 3.3.2 Formazione. Profili di ruolo, percorsi formativi, ore svolte e carriere. Per consultare famiglie, profili professionali, schede competenze e raccordo alla programmazione delle assunzioni, vedere «3.3.1 Piano triennale dei fabbisogni – Profili professionali e di ruolo».",
+      "metrics": [
+        {
+          "label": "Profili censiti",
+          "value": "12"
+        },
+        {
+          "label": "Ore svolte",
+          "value": "328 / 480"
+        },
+        {
+          "label": "Gap aperti",
+          "value": "19"
+        },
+        {
+          "label": "Differenziale stipendiale",
+          "value": "40 ore certificate ogni anno"
+        },
+        {
+          "label": "Progressione tra aree",
+          "value": "120 ore nel triennio; 40 sul ruolo di arrivo"
+        },
+        {
+          "label": "Incarico EQ",
+          "value": "Leadership 24 ore; Guida del gruppo L3"
+        }
+      ],
+      "columns": [
+        "Ruolo",
+        "Famiglia",
+        "Area CCNL",
+        "Competenze trasversali e livello",
+        "Percorso formativo e ore",
+        "Ore svolte su 40",
+        "Gap aperti",
+        "Passo di carriera",
+        "Differenziale stipendiale",
+        "Progressione tra aree",
+        "Incarico EQ"
+      ],
+      "rows": [
+        [
+          "R01 Responsabile di settore",
+          "Direzione",
+          "Funzioni locali",
+          "Leadership L3; pianificazione L3",
+          "Governance e gestione team · 24 ore",
+          "32",
+          "1",
+          "Direttore di area",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "R02 Referente anticorruzione",
+          "Controllo e integrità",
+          "Funzioni locali",
+          "Etica pubblica L3; analisi del rischio L2",
+          "Prevenzione della corruzione · 20 ore",
+          "28",
+          "2",
+          "Responsabile prevenzione e trasparenza",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "R03 Contratti pubblici",
+          "Amministrativa",
+          "Funzioni locali",
+          "Negoziazione L2; precisione L3",
+          "Affidamenti e contratti · 24 ore",
+          "36",
+          "1",
+          "Specialista contratti",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "R04 Performance",
+          "Pianificazione e controllo",
+          "Funzioni locali",
+          "Orientamento ai risultati L3; analisi L2",
+          "Indicatori e misurazione della performance · 20 ore",
+          "24",
+          "2",
+          "Responsabile performance",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "R05 Risorse umane",
+          "Amministrativa",
+          "Funzioni locali",
+          "Ascolto L2; collaborazione L3",
+          "Gestione del personale e relazioni sindacali · 20 ore",
+          "30",
+          "1",
+          "Specialista risorse umane",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "R06 Referente formazione",
+          "Sviluppo organizzativo",
+          "Funzioni locali",
+          "Facilitazione L3; comunicazione L2",
+          "Analisi dei fabbisogni e progettazione formativa · 16 ore",
+          "26",
+          "1",
+          "Coordinatore formazione",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "R07 Bilancio",
+          "Economico-finanziaria",
+          "Funzioni locali",
+          "Precisione L3; problem solving L2",
+          "Bilancio armonizzato e programmazione · 24 ore",
+          "34",
+          "1",
+          "Responsabile finanziario",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "R08 Documentale",
+          "Amministrativa",
+          "Funzioni locali",
+          "Organizzazione L3; attenzione al dettaglio L3",
+          "Gestione documentale e conservazione · 16 ore",
+          "22",
+          "2",
+          "Coordinatore documentale",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "R09 Transizione digitale",
+          "Digitale e innovazione",
+          "Funzioni locali",
+          "Innovazione L3; lavoro in rete L2",
+          "Servizi digitali e sicurezza informatica · 24 ore",
+          "30",
+          "2",
+          "Responsabile transizione digitale",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "R10 SUE/SUAP",
+          "Tecnica e servizi",
+          "Funzioni locali",
+          "Orientamento all'utenza L3; gestione dei tempi L2",
+          "Procedimenti edilizi e attività produttive · 20 ore",
+          "18",
+          "2",
+          "Responsabile sportello unico",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "R11 Servizi sociali",
+          "Servizi alla persona",
+          "Funzioni locali",
+          "Empatia L3; collaborazione L3",
+          "Progettazione degli interventi e rete territoriale · 24 ore",
+          "28",
+          "2",
+          "Coordinatore dei servizi sociali",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "R12 Capo squadra",
+          "Tecnica e operativa",
+          "Funzioni locali",
+          "Coordinamento L2; sicurezza L3",
+          "Sicurezza operativa e coordinamento attività · 16 ore",
+          "20",
+          "2",
+          "Capo reparto",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "R13 Coordinatore della Polizia locale",
+          "Vigilanza",
+          "Funzioni locali",
+          "Coordinamento L3; gestione operativa L3",
+          "Coordinamento e leadership · 40 ore",
+          "36",
+          "1",
+          "Comandante di Polizia locale",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "R14 Agente di Polizia locale",
+          "Vigilanza",
+          "Funzioni locali",
+          "Presidio territoriale L2; comunicazione L2",
+          "Polizia di prossimità e sicurezza stradale · 40 ore",
+          "32",
+          "2",
+          "Coordinatore della Polizia locale",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "R15 Istruttore dei servizi demografici",
+          "Amministrativa e servizi demografici",
+          "Funzioni locali",
+          "Orientamento all'utenza L3; precisione L3",
+          "Servizi demografici e gestione degli atti · 40 ore",
+          "40",
+          "0",
+          "Specialista dei servizi demografici",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ]
+      ],
+      "form": [
+        "Ruolo",
+        "Famiglia",
+        "Area CCNL",
+        "Competenze trasversali e livello",
+        "Percorso formativo e ore",
+        "Ore svolte su 40",
+        "Gap aperti",
+        "Passo di carriera",
+        "Differenziale stipendiale",
+        "Progressione tra aree",
+        "Incarico EQ"
+      ]
+    },
+    {
+      "id": "piano-fabbisogni-profili",
+      "title": "3.3.1 Piano triennale dei fabbisogni – Profili professionali e di ruolo",
+      "description": "Catalogo dei profili professionali e dei ruoli a supporto della programmazione delle assunzioni. Schede dimostrative con famiglia, area CCNL, competenze e raccordo alla formazione 3.3.2.",
+      "metrics": [
+        {
+          "label": "Famiglie professionali",
+          "value": "6"
+        },
+        {
+          "label": "Profili di ruolo",
+          "value": "15"
+        }
+      ],
+      "columns": [
+        "Area CCNL",
+        "Famiglia",
+        "Profilo professionale",
+        "Profilo di ruolo",
+        "Scheda competenze",
+        "Collegamento alla programmazione"
+      ],
+      "rows": [
+        [
+          "Funzioni locali",
+          "Amministrativa",
+          "Specialista amministrativo",
+          "Istruttore procedimenti",
+          "Servizi corretti e tempestivi; competenze amministrative e trasversali",
+          "Assunzioni amministrative; raccordo formativo 3.3.2"
+        ],
+        [
+          "Funzioni locali",
+          "Economico-finanziaria",
+          "Specialista contabile",
+          "Istruttore gestione finanziaria",
+          "Gestione economico-finanziaria; conoscenze contabili e capacità tecniche",
+          "Assunzioni finanziarie; raccordo formativo 3.3.2"
+        ],
+        [
+          "Funzioni locali",
+          "Tecnica",
+          "Tecnico dei lavori pubblici",
+          "Istruttore tecnico",
+          "Qualità e sicurezza degli interventi; competenze tecniche e operative",
+          "Assunzioni tecniche; raccordo formativo 3.3.2"
+        ],
+        [
+          "Funzioni locali",
+          "Servizi alla persona",
+          "Specialista servizi sociali",
+          "Assistente sociale coordinatore",
+          "Interventi e rete territoriale; competenze tecniche e relazionali",
+          "Assunzioni servizi alla persona; raccordo formativo 3.3.2"
+        ],
+        [
+          "Funzioni locali",
+          "Vigilanza",
+          "Agente di polizia locale",
+          "Agente di presidio territoriale",
+          "Sicurezza e presidio del territorio; competenze normative e operative",
+          "Assunzioni vigilanza; raccordo formativo 3.3.2"
+        ],
+        [
+          "Funzioni locali",
+          "Digitale",
+          "Specialista servizi digitali",
+          "Referente transizione digitale",
+          "Servizi accessibili e sicuri; competenze digitali e di innovazione",
+          "Assunzioni digitali; raccordo formativo 3.3.2"
+        ],
+        [
+          "Funzioni locali",
+          "Direzione",
+          "Responsabile di settore",
+          "R01 Responsabile di settore",
+          "Leadership L3; pianificazione L3",
+          "Fabbisogno direzionale; percorso Governance e gestione team"
+        ],
+        [
+          "Funzioni locali",
+          "Controllo e integrità",
+          "Referente anticorruzione",
+          "R02 Referente anticorruzione",
+          "Etica pubblica L3; analisi del rischio L2",
+          "Fabbisogno controllo; percorso Prevenzione della corruzione"
+        ],
+        [
+          "Funzioni locali",
+          "Amministrativa",
+          "Specialista contratti",
+          "R03 Contratti pubblici",
+          "Negoziazione L2; precisione L3",
+          "Fabbisogno contratti; percorso Affidamenti e contratti"
+        ],
+        [
+          "Funzioni locali",
+          "Pianificazione e controllo",
+          "Responsabile performance",
+          "R04 Performance",
+          "Orientamento ai risultati L3; analisi L2",
+          "Fabbisogno performance; percorso Indicatori e misurazione"
+        ],
+        [
+          "Funzioni locali",
+          "Amministrativa",
+          "Specialista risorse umane",
+          "R05 Risorse umane",
+          "Ascolto L2; collaborazione L3",
+          "Fabbisogno personale; percorso Gestione del personale"
+        ],
+        [
+          "Funzioni locali",
+          "Sviluppo organizzativo",
+          "Coordinatore formazione",
+          "R06 Referente formazione",
+          "Facilitazione L3; comunicazione L2",
+          "Fabbisogno formazione; percorso Analisi dei fabbisogni"
+        ],
+        [
+          "Funzioni locali",
+          "Economico-finanziaria",
+          "Responsabile finanziario",
+          "R07 Bilancio",
+          "Precisione L3; problem solving L2",
+          "Fabbisogno finanziario; percorso Bilancio e programmazione"
+        ],
+        [
+          "Funzioni locali",
+          "Amministrativa",
+          "Coordinatore documentale",
+          "R08 Documentale",
+          "Organizzazione L3; attenzione al dettaglio L3",
+          "Fabbisogno documentale; percorso Gestione documentale"
+        ],
+        [
+          "Funzioni locali",
+          "Digitale e innovazione",
+          "Responsabile transizione digitale",
+          "R09 Transizione digitale",
+          "Innovazione L3; lavoro in rete L2",
+          "Fabbisogno digitale; percorso Servizi digitali e sicurezza"
+        ],
+        [
+          "Funzioni locali",
+          "Tecnica e servizi",
+          "Responsabile sportello unico",
+          "R10 SUE/SUAP",
+          "Orientamento all'utenza L3; gestione dei tempi L2",
+          "Fabbisogno tecnico; percorso Procedimenti edilizi e produttivi"
+        ],
+        [
+          "Funzioni locali",
+          "Servizi alla persona",
+          "Coordinatore dei servizi sociali",
+          "R11 Servizi sociali",
+          "Empatia L3; collaborazione L3",
+          "Fabbisogno sociale; percorso Interventi e rete territoriale"
+        ],
+        [
+          "Funzioni locali",
+          "Tecnica e operativa",
+          "Capo reparto",
+          "R12 Capo squadra",
+          "Coordinamento L2; sicurezza L3",
+          "Fabbisogno operativo; percorso Sicurezza e coordinamento"
+        ],
+        [
+          "Funzioni locali",
+          "Vigilanza",
+          "Comandante di Polizia locale",
+          "R13 Coordinatore della Polizia locale",
+          "Coordinamento L3; gestione operativa L3",
+          "Fabbisogno vigilanza; percorso Coordinamento e leadership"
+        ],
+        [
+          "Funzioni locali",
+          "Vigilanza",
+          "Coordinatore della Polizia locale",
+          "R14 Agente di Polizia locale",
+          "Presidio territoriale L2; comunicazione L2",
+          "Fabbisogno vigilanza; percorso Polizia di prossimità"
+        ],
+        [
+          "Funzioni locali",
+          "Amministrativa e servizi demografici",
+          "Specialista dei servizi demografici",
+          "R15 Istruttore dei servizi demografici",
+          "Orientamento all'utenza L3; precisione L3",
+          "Fabbisogno demografico; percorso Servizi demografici e atti"
+        ]
+      ],
+      "form": [
+        "Area CCNL",
+        "Famiglia",
+        "Profilo professionale",
+        "Profilo di ruolo",
+        "Scheda competenze",
+        "Collegamento alla programmazione"
+      ]
+    }
+  ],
+  "layout": "cruscotto",
+  "theme": {
+    "palette": "verde-istituzionale",
+    "fonts": "istituzionale"
+  },
+  "navigation": "side"
+}
